@@ -151,7 +151,7 @@ Matches: 163
 | Xiaomi | Redmi AX6 | Qualcomm IPQ8071A | 512 | - | 4 | 1400 | WiFi Router |  | see devicepage | [HW](https://openwrt.org/toh/hwdata/xiaomi/xiaomi_redmi_ax6), [Device](https://openwrt.org/inbox:toh:xiaomi:xiaomi_redmi_ax6_ax3000) |
 | Xiaomi | Redmi AX6000 | MediaTek MT7986AV | 512 | - | 4 | 2000 | WiFi Router | Both Stock layout -and- OpenWRT U-boot layout images are available for Redmi AX6000.  Must first install Stock layout image, whereas U-boot layout image is entirely *optional*.   See Device Page for more details. | see devicepage, see git-commit | [HW](https://openwrt.org/toh/hwdata/xiaomi/xiaomi_redmi_ax6000), [Device](https://openwrt.org/toh/xiaomi/redmi_ax6000) |
 | YunCore | AX880 | Qualcomm IPQ8072A | 1024 | - | 4 | 2200 | WiFi AP | Also available as Renkforce CAP-800 in the EU | see devicepage, see git-commit | [HW](https://openwrt.org/toh/hwdata/yuncore/yuncore_ax880), [Device](https://openwrt.org/toh/yuncore/ax880) |
-| YunCore | FAP650 | Qualcomm IPQ6018 | 512 | - | 4 | 1800 | WiFi Router |  | unknown | [HW](https://openwrt.org/toh/hwdata/yuncore/yuncore_fap650) |
+| YunCore | FAP650 | Qualcomm IPQ6018 | 512 | - | 4 | 1800 | WiFi Router |  | see git-commit | [HW](https://openwrt.org/toh/hwdata/yuncore/yuncore_fap650) |
 | ZBT | ZBT-Z800AX | Qualcomm IPQ8072A | 1024 | 1x 3.0 | 4 | 2200 | WiFi Router |  | see git-commit | [HW](https://openwrt.org/toh/hwdata/zbt/zbt_zbt-z800ax) |
 | ZBT | ZBT-Z8102AX | MediaTek MT7981B | 1024 | 1x 3.0 | 2 | 1300 | WiFi Router |  | see git-commit | [HW](https://openwrt.org/toh/hwdata/zbtlink/zbtlink_zbt-z8102ax) |
 | ZBT | ZBT-Z8102AX | MediaTek MT7981B | 1024 | 1x 3.0 | 2 | 1300 | WiFi Router |  | see git-commit | [HW](https://openwrt.org/toh/hwdata/zbtlink/zbtlink_zbt-z8102ax_v2) |
