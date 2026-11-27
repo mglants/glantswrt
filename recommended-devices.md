@@ -1,6 +1,6 @@
 Source: https://openwrt.org/toh.json
 Filters: RAM >= 512, Cores >= 2, MHz >= 1300, 5GHz contains 'ax', C.Release contains '2'
-Matches: 163
+Matches: 164
 | Brand | Model | CPU | RAM | USB | Cores | MHz | Type | Comments | Install | HwData |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 8devices | Mango DVK | Qualcomm IPQ6010 | 512 | 1x 3.0 | 4 | 1800 | Single Board Computer |  | see git-commit | [HW](https://openwrt.org/toh/hwdata/8devices/8devices_mango_dvk) |
@@ -126,6 +126,7 @@ Matches: 163
 | TP-Link | BE450 | MediaTek MT7988D | 512 | Yes, 1x 3.0 | 3 | 1800 | WiFi Router | Despite WiFi-7 BE router, there is -no- 6 Ghz wireless signal in WLAN hardware | U-Boot TFTP + serial recovery, see git-commit | [HW](https://openwrt.org/toh/hwdata/tp-link/tp-link_be450), [Device](https://openwrt.org/toh/tp-link/be450) |
 | TP-Link | Deco X80-5G | Qualcomm IPQ8074A | 512 |  | 4 | 2200 | WiFi Router | From TP-Link websites: It appears that US version is in black color, whereas EU & other region version is in white color.  Both are in version v1.  It is not clear if there is any hardware difference among them - eg. 5G mmwave -vs- 5G NR.   OEM firmware from a different region may NOT be applicable to your region device.   Please take precaution on backup OEM firmware for your device, or search for OEM firmware in the -CORRECT REGION- on TP-Link website.. | see git-commit | [HW](https://openwrt.org/toh/hwdata/tp-link/tp-link_deco_x80-5g), [Device](https://openwrt.org/toh/tp-link/deco_x80-5g_v1) |
 | TP-Link | EAP610-Outdoor | Qualcomm IPQ6018 | 512 | - | 4 | 1800 | WiFi AP |  | TP-Link TFTP, U-Boot TFTP + serial recovery, see git-commit | [HW](https://openwrt.org/toh/hwdata/tp-link/tp-link_eap610-outdoor), [Device](https://openwrt.org/toh/tp-link/eap610-outdoor) |
+| TP-Link | EAP620 HD | Qualcomm IPQ8072A | 1024 | - | 4 | 1400 | WiFi AP |  | see git-commit | [HW](https://openwrt.org/toh/hwdata/tp-link/tp-link_eap620_hd_v1) |
 | TP-Link | EAP623-Outdoor HD | Qualcomm IPQ6018 | 1024 | - | 4 | 1800 | WiFi AP |  | see git-commit | [HW](https://openwrt.org/toh/hwdata/tp-link/tp-link_eap623-outdoor_hd_v1) |
 | TP-Link | EAP625-Outdoor HD | Qualcomm IPQ6000 | 512 | - | 4 | 1800 | WiFi AP |  | unknown | [HW](https://openwrt.org/toh/hwdata/tp-link/tp-link_eap625-outdoor_hd_v1) |
 | TP-Link | EAP660 HD | Qualcomm IPQ8072A | 1024 | - | 4 | 2200 | WiFi AP |  | unknown | [HW](https://openwrt.org/toh/hwdata/tp-link/tp-link_eap660_hd_v1) |
