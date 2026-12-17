@@ -1,6 +1,6 @@
 Source: https://openwrt.org/toh.json
 Filters: RAM >= 512, Cores >= 2, MHz >= 1300, 5GHz contains 'ax', C.Release contains '2'
-Matches: 164
+Matches: 165
 | Brand | Model | CPU | RAM | USB | Cores | MHz | Type | Comments | Install | HwData |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 8devices | Mango DVK | Qualcomm IPQ6010 | 512 | 1x 3.0 | 4 | 1800 | Single Board Computer |  | see git-commit | [HW](https://openwrt.org/toh/hwdata/8devices/8devices_mango_dvk) |
@@ -15,6 +15,7 @@ Matches: 164
 | Acer | Predator Connect W6 | MediaTek MT7986AV | 1024 | 1x 3.0 | 4 | 2000 | WiFi Router |  | see devicepage | [HW](https://openwrt.org/toh/hwdata/acer/acer_predator_w6), [Device](https://openwrt.org/toh/acer/predator_w6) |
 | Acer | Predator Connect W6d | MediaTek MT7986AV | 1024 | 1x 3.0 | 4 | 2000 | WiFi Router |  | see devicepage | [HW](https://openwrt.org/toh/hwdata/acer/acer_predator_w6d), [Device](https://openwrt.org/toh/acer/predator_w6) |
 | Acer | Predator Connect W6x | MediaTek MT7986AV | 1024 | 1x 3.0 | 4 | 2000 | WiFi Router |  | Serial | [HW](https://openwrt.org/toh/hwdata/acer/acer_predator_connect_w6x), [Device](https://openwrt.org/toh/acer/predator_connect_w6x) |
+| Adtran | 841-T6 | MediaTek MT7622BV | 512 | 1x 3.0 | 2 | 1350 | WiFi Router |  | Serial | [HW](https://openwrt.org/toh/hwdata/adtran_bluesocket/adtran_bluesocket_841-t6), [Device](https://openwrt.org/toh/adtran_bluesocket/841-t6) |
 | Adtran | SDG-8612 | MediaTek MT7986A | 2048 | 1x 3.0 | 4 | 2000 | WiFi Router | Device is picky with the power adapter. The LED next to the USB-C connector lights up red if the power adapter isn't accepted. | see git-commit | [HW](https://openwrt.org/toh/hwdata/bluesocket/bluesocket_sdg-8612), [Device](https://openwrt.org/toh/adtran_bluesocket/sdg-8612) |
 | Airpi | AP3000M | MediaTek MT7981B | 1024 |  | 2 | 1300 | WiFi AP |  | see git-commit | [HW](https://openwrt.org/toh/hwdata/airpi/airpi_ap3000m) |
 | Arcadyan / Astoria | AW1000 | Qualcomm IPQ8072A | 1024 | 1x 3.0 | 4 | 2000 | WiFi Router |  | U-Boot TFTP recovery, see git-commit | [HW](https://openwrt.org/toh/hwdata/arcadyanastoria/arcadyanastoria_aw1000), [Device](https://openwrt.org/toh/arcadyan/astoria/aw1000) |
