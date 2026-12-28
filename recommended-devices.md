@@ -92,7 +92,7 @@ Matches: 165
 | NETGEAR | WAX620 | Qualcomm IPQ8072A | 1024 | - | 4 | 1689 | WiFi AP |  | see git-commit | [HW](https://openwrt.org/toh/hwdata/netgear/netgear_wax620) |
 | NETGEAR | WAX630 | Qualcomm IPQ8074A | 1024 | - | 4 | 1651 | WiFi AP |  | see git-commit | [HW](https://openwrt.org/toh/hwdata/netgear/netgear_wax630) |
 | NRadio | C8-668GL | MediaTek MT7981B | 1024 | - | 2 | 1300 | Modem |  | see git-commit | [HW](https://openwrt.org/toh/hwdata/nradio/nradio_c8-668gl) |
-| Netcore | N60 Pro | MediaTek MT7986AV | 512 | 1x 3.0 | 4 | 2000 | WiFi Router |  | see git-commit | [HW](https://openwrt.org/toh/hwdata/netcore/netcore_n60_pro) |
+| Netcore | N60 Pro | MediaTek MT7986AV | 512 | 1x 3.0 | 4 | 2000 | WiFi Router |  | see devicepage, see git-commit | [HW](https://openwrt.org/toh/hwdata/netcore/netcore_n60_pro), [Device](https://openwrt.org/toh/netcore/n60_pro) |
 | Netcraze | NAP-630 | Mediatek MT7981B | 512 | - | 2 | 1300 | WiFi AP |  | see git-commit | [HW](https://openwrt.org/toh/hwdata/netcraze/netcraze_nap-630) |
 | Netcraze | NC-1812 | MediaTek MT7988D | 1024 | 1x 2.0, 1x 3.0 | 3 | 1800 | WiFi Router |  | see git-commit | [HW](https://openwrt.org/toh/hwdata/netcraze/netcraze_nc-1812) |
 | OpenEmbed | SOM7981 | MediaTek MT7981BA | 512 | 1x 3.0 | 2 | 1300 | Single Board Computer |  | see git-commit | [HW](https://openwrt.org/toh/hwdata/openembed/openembed_som7981) |
@@ -166,5 +166,5 @@ Matches: 165
 | ZyXEL | T-56 | MediaTek MT7986A | 1024 | 1x 3.0 | 4 | 2000 | WiFi Router | T-56 is an ISP (Odido) branded EX5601-T1.  Note however, the EX5601 installation instruction does NOT work here.   Check out OpenWrt Forum topic URL for more info. | U-Boot TFTP + serial recovery, see devicepage | [HW](https://openwrt.org/toh/hwdata/zyxel/zyxel_t-56), [Device](https://openwrt.org/toh/zyxel/t-56) |
 | ZyXEL | WX5600-T0 | MediaTek MT7986B | 512 | - | 4 | 1600 | WiFi Router | WX5600-T0 is a service-provider device so it appears official firmware update is only provided via ISP channel. | see devicepage, unknown | [HW](https://openwrt.org/toh/hwdata/zyxel/zyxel_wx5600-t0), [Device](https://openwrt.org/toh/zyxel/wx5600-t0) |
 | ipTIME | AX7800M-6E | MediaTek MT7986AV | 512 | 1x 3.0 | 4 | 2000 | WiFi Router |  | U-Boot TFTP recovery, see devicepage, see git-commit | [HW](https://openwrt.org/toh/hwdata/iptime/iptime_ax7800m-6e), [Device](https://openwrt.org/toh/iptime/ax7800m-6e) |
-| netis | NX62 | MediaTek MT7986AV | 512 | 1x 3.0 | 4 | 2000 | WiFi Router | Identical hardware to Netcore N60 Pro. | see git-commit | [HW](https://openwrt.org/toh/hwdata/netis/netis_nx62), [Device](https://openwrt.org/toh/netcore/n60_pro) |
+| netis | NX62 | MediaTek MT7986AV | 512 | 1x 3.0 | 4 | 2000 | WiFi Router | The hardware is identical to Netcore N60 Pro | see devicepage, see git-commit | [HW](https://openwrt.org/toh/hwdata/netis/netis_nx62), [Device](https://openwrt.org/toh/netcore/n60_pro) |
 | prpl Foundation | Haze (WNC LVRP) | Qualcomm IPQ8072A | 2048 | 1x 3.0 | 4 | 2200 | WiFi Router |  | see git-commit | [HW](https://openwrt.org/toh/hwdata/prpl/prpl_haze_wnc_lvrp) |
